@@ -1,0 +1,29 @@
+# Xcode user state and build products
+DerivedData/
+build/
+*.xcuserstate
+xcuserdata/
+*.xccheckout
+*.xcscmblueprint
+
+# Swift Package Manager
+.build/
+.swiftpm/
+
+# Local configuration and secrets
+*.xcconfig.local
+.env
+.env.*
+!*.env.example
+
+# App-managed/user content
+*.mp3
+*.m4a
+*.aac
+*.wav
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+
+# macOS
+.DS_Store
