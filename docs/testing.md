@@ -2,7 +2,7 @@
 
 ## Milestone 0
 
-The generic iOS Simulator build passed with Xcode 27.3. After installing a runtime, run the `PodPlayer` scheme and verify that the Library empty state appears.
+The generic iOS Simulator build passed with Xcode 27.3. Simulator install, launch, and visual inspection of the Library empty state passed on iOS 27.3. Milestone 0 had no automated test target.
 
 ## Unit tests
 

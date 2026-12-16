@@ -1,10 +1,10 @@
 # Roadmap
 
-## Milestone 0 — Environment and scaffolding (current)
+## Milestone 0 — Environment and scaffolding (complete)
 
-The environment assessment, documentation, native project scaffold, and generic simulator build are complete. Launch verification requires an iOS Simulator runtime.
+The native project built successfully, and the Library empty state was verified on an iPhone 18 Pro simulator running iOS 27.3.
 
-## Milestone 1 — Audio library (not authorized)
+## Milestone 1 — Audio library (in progress)
 
 Persistent domain models, RSS ingestion and durable refresh merging, private/public feeds, local audio import, library UI, combined filtering and sorting, manual playback status, and deterministic automated tests.
 

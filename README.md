@@ -2,7 +2,7 @@
 
 Pod Player is a personal, local-first iOS library for podcasts and spoken audio. It is designed around durable catalogs, useful historical filtering, and deterministic chronological playback rather than recency.
 
-The minimal SwiftUI app builds with Xcode 27.3. Milestone 0 launch verification is pending an iOS Simulator runtime. See [docs/environment.md](docs/environment.md).
+Milestone 0 is complete. The minimal SwiftUI app built with Xcode 27.3 and displayed the Library empty state on an iPhone 18 Pro simulator running iOS 27.3. Milestone 1 is in progress.
 
 ## Intended stack
 

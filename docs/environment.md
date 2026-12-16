@@ -9,14 +9,14 @@ Assessment updated on 2026-12-15.
 | SDKs | iOS and iOS Simulator 27.3 |
 | Standalone Command Line Tools | Package 26.6 |
 | Git | 2.54.0 |
-| Simulator runtimes and devices | None listed by `simctl` |
+| Simulator runtimes and devices | iOS 27.3 runtime; launch verified on iPhone 18 Pro |
 | Physical iOS devices | None listed by `devicectl` |
 
 The app targets iOS 17.0 and later for SwiftData. The generic simulator build succeeded using Xcode 27.3 and its iOS 27.3 SDK.
 
 ## Simulator setup
 
-Install an iOS Simulator runtime in Xcode Settings under Components (called Platforms in some versions). Select or create an iPhone simulator, then run the `PodPlayer` scheme. Simulator launch remains unverified.
+On a fresh setup, install an iOS Simulator runtime in Xcode Settings under Components. Select or create an iPhone simulator, then run the `PodPlayer` scheme.
 
 ## Signing and physical devices
 
