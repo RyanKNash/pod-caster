@@ -13,7 +13,7 @@
 		};
 		000000000000000000000002 = {
 			isa = PBXGroup;
-			children = (000000000000000000000005, 000000000000000000000003);
+			children = (000000000000000000000005, 00000000000000000000000f, 000000000000000000000003);
 			sourceTree = "<group>";
 		};
 		000000000000000000000003 = {
@@ -45,12 +45,22 @@
 		};
 		000000000000000000000007 = {
 			isa = PBXSourcesBuildPhase;
-			files = (000000000000000000000008);
+			files = (000000000000000000000008, 000000000000000000000010);
 			buildActionMask = 2147483647;
 		};
 		000000000000000000000008 = {
 			isa = PBXBuildFile;
 			fileRef = 000000000000000000000005;
+		};
+		00000000000000000000000f = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = PodPlayer/Domain/EpisodeQuery.swift;
+			sourceTree = "<group>";
+		};
+		000000000000000000000010 = {
+			isa = PBXBuildFile;
+			fileRef = 00000000000000000000000f;
 		};
 		000000000000000000000009 = {
 			isa = XCConfigurationList;
