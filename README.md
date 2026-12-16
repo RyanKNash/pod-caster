@@ -23,3 +23,5 @@ No third-party dependencies are planned for the initial milestones.
 
 Development proceeds through verified milestone checkpoints under the conventions in [AGENTS.md](AGENTS.md).
 
+For cross-device work, start with [current status](docs/status.md) and the [handoff](docs/handoff.md). Setup is documented for [macOS](docs/environment/macos.md) and [Windows](docs/environment/windows.md).
+

@@ -26,7 +26,7 @@ docs/
   decisions/
 ```
 
-`PodPlayer.xcodeproj` builds `PodPlayer/App/PodPlayerApp.swift`. The remaining directories above describe where feature code and tests will go as they are introduced.
+`PodPlayer.xcodeproj` builds the SwiftUI entry point and the Foundation-only query in `PodPlayer/Domain/EpisodeQuery.swift`. The remaining feature directories describe where code will go as it is introduced. See [status](status.md) for current verification.
 
 ## Boundaries
 

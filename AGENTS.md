@@ -7,6 +7,9 @@
 - Ask the owner about material ambiguity, major product or architectural decisions, new dependencies or expenses, system changes or elevated permissions, Apple credentials or signing, physical-device access, destructive operations, and blockers that remain after investigation.
 - Before closing a milestone, check its acceptance criteria, run relevant tests, build, exercise available simulators, review security, reliability, and maintainability, and document verification and known limitations.
 - Inspect existing files and Git state before editing.
+- Start assignments by reading [status](docs/status.md) and [handoff](docs/handoff.md), inspecting local changes, and fetching the remote. Use task branches when development may overlap. Preserve unrelated edits, understand both sides of substantive conflicts, avoid force-push, and verify before merging into the primary branch.
+- Git carries source, context, and responsibilities between Windows and macOS. Update the handoff with the branch, relevant commits, changes, actual verification, assumptions, blockers, and next assignment with its required platform and commands.
+- Distinguish implementation, static review, unit tests, macOS compilation, simulator verification, and physical-device verification. Apple-native verification takes place on macOS.
 - Keep changes small, independently testable, and native to Apple platforms.
 - Do not claim builds, tests, simulator launches, or device runs that were not executed successfully.
 - Do not add third-party dependencies without documenting their purpose and approval rationale.
