@@ -15,3 +15,6 @@ Filtering and deterministic ordering will live in reusable domain logic shared b
 - User state and managed local files survive publisher metadata changes.
 - Missing remote availability is represented independently from record existence.
 - Milestone 1 tests must cover disappearing episodes and playback-state preservation.
+
+## STATUS
+Approved

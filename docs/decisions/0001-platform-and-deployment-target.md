@@ -17,3 +17,5 @@ SwiftData is required by the project brief and first became available in iOS 17.
 - Full Xcode with an iOS 17-or-newer SDK is required.
 - The deployment target applies to supported iOS versions across devices.
 
+## STATUS
+Approved
