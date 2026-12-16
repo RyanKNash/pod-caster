@@ -26,7 +26,7 @@ docs/
   decisions/
 ```
 
-The Xcode project and source directories will be created after full Xcode is available, so their generated settings can be validated rather than hand-authored blindly.
+`PodPlayer.xcodeproj` builds `PodPlayer/App/PodPlayerApp.swift`. The remaining directories above describe where feature code and tests will go as they are introduced.
 
 ## Boundaries
 

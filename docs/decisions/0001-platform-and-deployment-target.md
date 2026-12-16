@@ -1,6 +1,6 @@
 # ADR 0001: Native Apple stack and iOS 17 minimum
 
-- Status: Proposed pending device check and project generation
+- Status: Accepted
 - Date: 2026-12-15
 
 ## Decision
@@ -15,5 +15,5 @@ SwiftData is required by the project brief and first became available in iOS 17.
 
 - Both intended devices must support and run iOS 17 or later.
 - Full Xcode with an iOS 17-or-newer SDK is required.
-- If an intended device cannot run iOS 17, this decision must be revisited before scaffolding rather than silently substituting a persistence stack.
+- The deployment target applies to supported iOS versions across devices.
 

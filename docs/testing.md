@@ -2,7 +2,7 @@
 
 ## Milestone 0
 
-Validate the generated project with an actual simulator build and launch once Xcode is installed. No successful iOS build or launch is currently claimed.
+The generic iOS Simulator build passed with Xcode 27.3. After installing a runtime, run the `PodPlayer` scheme and verify that the Library empty state appears.
 
 ## Unit tests
 

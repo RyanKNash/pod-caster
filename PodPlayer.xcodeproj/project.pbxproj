@@ -1,0 +1,119 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	objectVersion = 56;
+	objects = {
+		000000000000000000000001 = {
+			isa = PBXProject;
+			mainGroup = 000000000000000000000002;
+			productRefGroup = 000000000000000000000003;
+			targets = (000000000000000000000004);
+			buildConfigurationList = 000000000000000000000009;
+			compatibilityVersion = "Xcode 14.0";
+		};
+		000000000000000000000002 = {
+			isa = PBXGroup;
+			children = (000000000000000000000005, 000000000000000000000003);
+			sourceTree = "<group>";
+		};
+		000000000000000000000003 = {
+			isa = PBXGroup;
+			children = (000000000000000000000006);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		000000000000000000000004 = {
+			isa = PBXNativeTarget;
+			name = PodPlayer;
+			productName = PodPlayer;
+			productReference = 000000000000000000000006;
+			productType = "com.apple.product-type.application";
+			buildConfigurationList = 00000000000000000000000a;
+			buildPhases = (000000000000000000000007);
+		};
+		000000000000000000000005 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = PodPlayer/App/PodPlayerApp.swift;
+			sourceTree = "<group>";
+		};
+		000000000000000000000006 = {
+			isa = PBXFileReference;
+			explicitFileType = wrapper.application;
+			path = PodPlayer.app;
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+		000000000000000000000007 = {
+			isa = PBXSourcesBuildPhase;
+			files = (000000000000000000000008);
+			buildActionMask = 2147483647;
+		};
+		000000000000000000000008 = {
+			isa = PBXBuildFile;
+			fileRef = 000000000000000000000005;
+		};
+		000000000000000000000009 = {
+			isa = XCConfigurationList;
+			buildConfigurations = (00000000000000000000000b, 00000000000000000000000c);
+			defaultConfigurationName = Release;
+			defaultConfigurationIsVisible = 0;
+		};
+		00000000000000000000000a = {
+			isa = XCConfigurationList;
+			buildConfigurations = (00000000000000000000000d, 00000000000000000000000e);
+			defaultConfigurationName = Release;
+			defaultConfigurationIsVisible = 0;
+		};
+		00000000000000000000000b = {
+			isa = XCBuildConfiguration;
+			name = Debug;
+			buildSettings = {
+			IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+			SDKROOT = iphoneos;
+			SWIFT_VERSION = 5.0;
+			};
+		};
+		00000000000000000000000c = {
+			isa = XCBuildConfiguration;
+			name = Release;
+			buildSettings = {
+			IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+			SDKROOT = iphoneos;
+			SWIFT_VERSION = 5.0;
+			};
+		};
+		00000000000000000000000d = {
+			isa = XCBuildConfiguration;
+			name = Debug;
+			buildSettings = {
+			GENERATE_INFOPLIST_FILE = YES;
+			INFOPLIST_KEY_CFBundleDisplayName = "Pod Player";
+			INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+			INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+			PRODUCT_BUNDLE_IDENTIFIER = com.podplayer.personal;
+			PRODUCT_NAME = "$(TARGET_NAME)";
+			TARGETED_DEVICE_FAMILY = "1,2";
+			SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+			MARKETING_VERSION = 0.1.0;
+			CURRENT_PROJECT_VERSION = 1;
+			};
+		};
+		00000000000000000000000e = {
+			isa = XCBuildConfiguration;
+			name = Release;
+			buildSettings = {
+			GENERATE_INFOPLIST_FILE = YES;
+			INFOPLIST_KEY_CFBundleDisplayName = "Pod Player";
+			INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+			INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+			PRODUCT_BUNDLE_IDENTIFIER = com.podplayer.personal;
+			PRODUCT_NAME = "$(TARGET_NAME)";
+			TARGETED_DEVICE_FAMILY = "1,2";
+			SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+			MARKETING_VERSION = 0.1.0;
+			CURRENT_PROJECT_VERSION = 1;
+			};
+		};
+	};
+	rootObject = 000000000000000000000001;
+}

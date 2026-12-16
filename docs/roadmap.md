@@ -2,7 +2,7 @@
 
 ## Milestone 0 — Environment and scaffolding (current)
 
-Environment assessment and repository documentation are complete. Native project scaffolding, simulator build, and launch are blocked pending Xcode and an iOS runtime.
+The environment assessment, documentation, native project scaffold, and generic simulator build are complete. Launch verification requires an iOS Simulator runtime.
 
 ## Milestone 1 — Audio library (not authorized)
 

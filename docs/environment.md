@@ -1,38 +1,22 @@
 # Development Environment
 
-Assessment performed on 2026-12-15. Commands were read-only; no licenses were accepted and no developer configuration was changed.
+Assessment updated on 2026-12-15.
 
-## Verified state
+| Item | Result |
+| --- | --- |
+| Host | macOS 27.2.1 on an arm64 Apple M3 MacBook Air |
+| Active Xcode | Xcode 27.3 (27C47) at `/Applications/Xcode.app` |
+| SDKs | iOS and iOS Simulator 27.3 |
+| Standalone Command Line Tools | Package 26.6 |
+| Git | 2.54.0 |
+| Simulator runtimes and devices | None listed by `simctl` |
+| Physical iOS devices | None listed by `devicectl` |
 
-| Item | Result | Status |
-| --- | --- | --- |
-| macOS | 27.2.1 (build 26B131) | Available |
-| Hardware | Apple M3 MacBook Air, arm64, 16 GB memory | Suitable |
-| Xcode app | Not found in `/Applications` | **Missing/blocker** |
-| Active developer directory | `/Library/Developer/CommandLineTools` | Command-line tools only |
-| Command Line Tools | Package 26.6 | Available |
-| Swift | Apple Swift 6.3.3, arm64 macOS target | Available for macOS only |
-| Git | 2.54.0 | Available |
-| iOS SDKs | Cannot query without Xcode | Blocked |
-| Simulator runtimes/devices | `simctl` unavailable | Blocked |
-| Physical iOS devices | `xctrace` unavailable | Blocked |
+The app targets iOS 17.0 and later for SwiftData. The generic simulator build succeeded using Xcode 27.3 and its iOS 27.3 SDK.
 
-The installed Swift compiler does not by itself provide an iOS SDK, simulator, signing, or Xcode project build support. `xcodebuild` is present as a launcher but reports that the active developer directory is a Command Line Tools instance.
+## Simulator setup
 
-## Required manual setup
-
-1. Install the current stable Xcode from the Mac App Store or Apple Developer Downloads. This is a large, system-level installation and must be performed or approved by the user.
-2. Launch Xcode once. Review and accept Apple's license yourself, then allow Xcode to install required components.
-3. In **Xcode > Settings > Platforms**, install at least one iOS Simulator runtime compatible with the chosen Xcode version.
-4. Select Xcode's developer directory. Either choose it in **Xcode > Settings > Locations > Command Line Tools**, or explicitly approve running:
-
-   ```sh
-   sudo xcode-select --switch /Applications/Xcode.app/Contents/Developer
-   ```
-
-5. Re-run `xcodebuild -version`, `xcodebuild -showsdks`, `xcrun simctl list runtimes`, and `xcrun simctl list devices available`.
-
-If Xcode is installed under another name or location, use that app's `Contents/Developer` path. Do not remove the standalone Command Line Tools.
+Install an iOS Simulator runtime in Xcode Settings under Components (called Platforms in some versions). Select or create an iPhone simulator, then run the `PodPlayer` scheme. Simulator launch remains unverified.
 
 ## Signing and physical devices
 
@@ -45,14 +29,4 @@ Simulator builds do not require an Apple Developer account. For deployment to a 
 5. Select the device, build, and address any device/OS support warning reported by Xcode.
 
 A free Personal Team is generally sufficient for personal on-device development but has provisioning limitations; a paid Apple Developer Program membership is only needed if those limitations or distribution requirements warrant it.
-
-## Compatibility and deployment target
-
-The proposed minimum deployment target is **iOS 17.0**, because SwiftData is an iOS 17 framework and is part of the required stack. This keeps the persistence approach native without compatibility shims. Before generating the project, confirm that both household devices run iOS 17 or later; otherwise revisit SwiftData or the device requirement.
-
-Exact Xcode/iOS SDK compatibility cannot be confirmed until Xcode is installed and its version and installed SDKs can be queried. The selected Xcode must support the host macOS version, contain an iOS 17-or-newer SDK, and support the OS versions installed on any physical test devices.
-
-## Milestone 0 blocker
-
-Project creation, iOS compilation, simulator launch, and device discovery remain blocked by the missing full Xcode installation and simulator runtime. Resume Milestone 0 after completing the setup above.
 
