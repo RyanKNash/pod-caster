@@ -21,5 +21,5 @@ No third-party dependencies are planned for the initial milestones.
 2. Install an iOS Simulator runtime and select an iPhone simulator.
 3. Run the `PodPlayer` scheme. The Library screen should show an empty state.
 
-Milestone 1 must not begin until Milestone 0 has been reviewed and explicitly approved.
+Development proceeds through verified milestone checkpoints under the conventions in [AGENTS.md](AGENTS.md).
 
